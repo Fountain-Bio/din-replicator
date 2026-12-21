@@ -158,7 +158,7 @@ jobs:
           echo "APPLE_SIGNING_IDENTITY=$identity" >> "$GITHUB_ENV"
 
       - name: Build the DMG
-        uses: tauri-apps/tauri-action@action-v1.0.0
+        uses: tauri-apps/tauri-action@action-v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # bundle.createUpdaterArtifacts in tauri.conf.json makes the bundler write
@@ -276,7 +276,7 @@ jobs:
         run: cargo install artifact-signing-cli --version 0.11.0 --locked
 
       - name: Build the installer
-        uses: tauri-apps/tauri-action@action-v1.0.0
+        uses: tauri-apps/tauri-action@action-v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # bundle.createUpdaterArtifacts in tauri.conf.json makes the bundler sign the NSIS
